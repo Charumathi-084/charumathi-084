@@ -1,4 +1,8 @@
-Hi there, I'm Charumathi 👋
+### Hi there, I'm Charumathi 👋
+
+I am a **QA Automation Engineer** focused on ensuring software reliability through automated UI and API testing.
+
+---
 
 ### 🛠️ Tech Stack & Tools
 
@@ -9,8 +13,18 @@ Hi there, I'm Charumathi 👋
 ![Git](https://shields.io)
 ![GitHub](https://shields.io)
 
-I am a QA  Engineer focused on ensuring software reliability through automated testing.
-• 🔭 Currently working on: Web UI and REST API automation frameworks
-• 🛠️ Tech Stack: Java, Selenium WebDriver, REST Assured, HTML, API Testing (GET, POST, PUT, DELETE)
-• 📌 Featured Work: Automated end-to-end e-commerce test suites and RESTful API validation projects
-• 🌱 Always learning: New testing tools, CI/CD integration, and scalable test architecture
+---
+
+### 🚀 About Me
+
+- 🔭 **Currently working on:** Web UI and REST API automation frameworks
+- 📌 **Featured Work:** Automated end-to-end e-commerce test suites and RESTful API validation projects (GET, POST, PUT, DELETE)
+- 🌱 **Always learning:** CI/CD integration, test architecture, and scalable automation tools
+
+---
+
+### 📊 GitHub Stats
+
+![Charumathi's GitHub Stats](https://vercel.app)
+
+![Top Languages](https://vercel.app)
