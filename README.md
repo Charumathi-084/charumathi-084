@@ -38,7 +38,7 @@ I am a **QA Automation Engineer** focused on ensuring software reliability throu
 
 ### 📊 GitHub Stats
 
-![GitHub Streak](https://https://demolab.com)
+![GitHub Streak](https://demolab.com)
 
 ![Profile Details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=charumathi084-eng&theme=tokyonight)
 
