@@ -6,12 +6,12 @@ I am a **QA Automation Engineer** focused on ensuring software reliability throu
 
 ### 🛠️ Tech Stack & Tools
 
-![Java](https://shields.io)
-![Selenium](https://shields.io)
-![REST Assured](https://shields.io)
-![HTML5](https://shields.io)
-![Git](https://shields.io)
-![GitHub](https://shields.io)
+![Java](URL_PREFIX/img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Selenium](URL_PREFIX/img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white)
+![REST Assured](URL_PREFIX/img.shields.io/badge/REST_Assured-009688?style=for-the-badge&logo=postman&logoColor=white)
+![HTML5](URL_PREFIX/img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![Git](URL_PREFIX/img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](URL_PREFIX/img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 ---
 
@@ -25,6 +25,6 @@ I am a **QA Automation Engineer** focused on ensuring software reliability throu
 
 ### 📊 GitHub Stats
 
-![Charumathi's GitHub Stats](https://vercel.app)
+![Charumathi's GitHub Stats](URL_PREFIX/github-readme-stats.vercel.app/api?username=charumathi084-eng&show_icons=true&theme=tokyonight)
 
-![Top Languages](https://vercel.app)
+![Top Languages](URL_PREFIX/github-readme-stats.vercel.app/api/top-langs/?username=charumathi084-eng&layout=compact&theme=tokyonight)
