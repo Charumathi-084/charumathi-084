@@ -5,10 +5,9 @@
 
 <!-- Animated Typing Intro -->
 <div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+Bulletproof+UI+Automation+Frameworks;Validating+RESTful+APIs+with+Precision;Ensuring+Zero-Defect+Software+Delivery;Always+Exploring+Next-Gen+Testing+Tools" alt="Typing SVG" />
-  </a>
+  <img src="https://capsule-render[DOT]vercel[DOT]app/api?type=transparent&height=65&color=38BDF8&text=Building%20Bulletproof%20UI%20%26%20API%20Automation%20Frameworks&fontSize=20&animation=twinkling&fontAlignY=50" width="100%" />
 </div>
+
 
 <br/>
 
