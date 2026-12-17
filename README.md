@@ -17,7 +17,7 @@
   <a href="https://www.linkedin.com/in/charu2004">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white" alt="LinkedIn" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=charumathi084-eng&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=charumathi-084&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
 </div>
 
 ---
@@ -66,11 +66,11 @@ Mindset: "Quality is never an accident; it is always the result of intelligent e
 ### 📊 Live GitHub Analytics
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=charumathi084-eng&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=charumathi-084&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
   <br/><br/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=charumathi084-eng&theme=tokyonight" alt="Profile Details" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=charumathi-084&theme=tokyonight" alt="Profile Details" />
   <br/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=charumathi084-eng&theme=tokyonight" alt="Top Languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=charumathi-084&theme=tokyonight" alt="Top Languages" />
 </div>
 
 ---
