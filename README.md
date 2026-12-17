@@ -2,7 +2,7 @@
 <!-- Animated Wave Header -->
 <div align="center">
 
-![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Charumathi%20S&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=QA%20Automation%20Engineer%20-%20UI%20and%20API%20Specialist&descAlignY=60&descSize=18)
+![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Charumathi%20S&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=QA%20Engineer%20-%20UI%20and%20API%20Tester&descAlignY=60&descSize=18)
 
 </div>
 
