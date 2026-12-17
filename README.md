@@ -1,6 +1,9 @@
+
 <!-- Animated Wave Header -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=Charumathi%20S&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=QA%20Automation%20Engineer%20%7C%20UI%20%26%20API%20Specialist&descAlignY=60&descSize=18" width="100%" />
+
+![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Charumathi%20S&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=QA%20Automation%20Engineer%20-%20UI%20and%20API%20Specialist&descAlignY=60&descSize=18)
+
 </div>
 
 <!-- Animated Typing Intro -->
