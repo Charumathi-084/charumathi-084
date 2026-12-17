@@ -65,16 +65,32 @@ Mindset: "Quality is never an accident; it is always the result of intelligent e
 </div>
 
 ---
+---
 
 ### 📊 Live GitHub Analytics
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=charumathi-084&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-  <br/><br/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=charumathi-084&theme=tokyonight" alt="Profile Details" />
-  <br/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=charumathi-084&theme=tokyonight" alt="Top Languages" />
+
+  <table>
+    <!-- Top Row: 2 Smaller Boxes Side-by-Side -->
+    <tr>
+      <td align="center" width="50%">
+        <img src="https://streak-stats.demolab.com?user=charumathi-084&theme=tokyonight&hide_border=true" alt="GitHub Streak" width="100%" />
+      </td>
+      <td align="center" width="50%">
+        <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=charumathi-084&theme=tokyonight" alt="Top Languages" width="100%" />
+      </td>
+    </tr>
+    <!-- Bottom Row: 1 Big Wide Box Spanning Both Columns -->
+    <tr>
+      <td align="center" colspan="2">
+        <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=charumathi-084&theme=tokyonight" alt="Profile Details" width="100%" />
+      </td>
+    </tr>
+  </table>
+
 </div>
+
 
 ---
 
