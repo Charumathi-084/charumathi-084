@@ -8,7 +8,8 @@ I am a **QA Automation Engineer** focused on ensuring software reliability throu
 
 ![Java](URL_PREFIX/img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Selenium](URL_PREFIX/img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white)
-![REST Assured](URL_PREFIX/img.shields.io/badge/REST_Assured-009688?style=for-the-badge&logo=postman&logoColor=white)
+![REST Assured](URL_PREFIX/img.shields.io/badge/REST%20Assured-009688?style=for-the-badge&logo=swagger&logoColor=white)
+![JavaScript](URL_PREFIX/img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
 ![HTML5](URL_PREFIX/img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![Git](URL_PREFIX/img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](URL_PREFIX/img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
