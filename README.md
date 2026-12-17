@@ -5,7 +5,9 @@
 
 <!-- Animated Typing Intro -->
 <div align="center">
-  <img src="https://capsule-render[DOT]vercel[DOT]app/api?type=transparent&height=65&color=38BDF8&text=Building%20Bulletproof%20UI%20%26%20API%20Automation%20Frameworks&fontSize=20&animation=twinkling&fontAlignY=50" width="100%" />
+  
+![Intro](https://capsule-render.vercel.app/api?type=transparent&height=65&color=38BDF8&text=Building%20Bulletproof%20UI%20%26%20API%20Automation%20Frameworks&fontSize=20&animation=twinkling&fontAlignY=50)
+
 </div>
 
 
